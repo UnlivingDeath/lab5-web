@@ -1,0 +1,21 @@
+{
+  "name": "shopadmin-backend",
+  "version": "1.0.0",
+  "description": "ShopAdmin backend for Lab 4 Homework & Lab 5 In-Class Exercises",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "multer": "^1.4.5-lts.1",
+    "node-cron": "^3.0.3",
+    "socket.io": "^4.8.1"
+  }
+}
